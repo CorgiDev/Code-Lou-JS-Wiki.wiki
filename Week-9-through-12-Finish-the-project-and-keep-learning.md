@@ -1,5 +1,6 @@
 ## Table of Contents
 
+- [Treehouse courses due this week](#Treehouse-courses-due-this-week)
 - [Optional Treehouse Courses](#optional-treehouse-courses)
 - [Additional Recommended Courses](#additional-recommended-courses)
 - [What to expect after Week 8](#what-to-expect-after-week-8)
@@ -11,9 +12,9 @@
    - [Documentation](#documentation)
    - [Tutorials](#tutorials)
 
-## Optional Treehouse Courses
+## Treehouse courses due this week
 
-- []()
+- [oAuth Authentication with Passport](https://teamtreehouse.com/library/oauth-authentication-with-passport)
 
 ## Additional Recommended Courses
 
